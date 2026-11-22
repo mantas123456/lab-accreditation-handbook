@@ -183,6 +183,9 @@ uncertainty of the certified value.
   [calibration and LOD/LOQ](https://lab-quality-toolkit-3go33hyzzwjhwpktn8tles.streamlit.app/Method_validation?example=calibration),
   [outlier tests](https://lab-quality-toolkit-3go33hyzzwjhwpktn8tles.streamlit.app/Method_validation?example=outliers) and
   [method comparison](https://lab-quality-toolkit-3go33hyzzwjhwpktn8tles.streamlit.app/Method_validation?example=method-comparison) (the free app may take about 30 seconds to wake up).
+- The [Measurement Uncertainty Handbook](https://mantas123456.github.io/measurement-uncertainty-handbook/) goes deeper on the statistics:
+  its [method validation chapter](https://mantas123456.github.io/measurement-uncertainty-handbook/02-validation/) will cover linearity, LOD/LOQ,
+  trueness and precision with runnable Python notebooks (in preparation).
 
 ## Related clauses
 

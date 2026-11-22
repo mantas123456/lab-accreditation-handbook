@@ -275,6 +275,9 @@ The spreadsheet uses the same calculation as `labqc.uncertainty.combine`, and th
 - The labqc web app opens [the moisture budget of this example](https://lab-quality-toolkit-3go33hyzzwjhwpktn8tles.streamlit.app/Uncertainty_budget?example=moisture)
   or [a top-down estimate from QC and PT data](https://lab-quality-toolkit-3go33hyzzwjhwpktn8tles.streamlit.app/Uncertainty_budget?example=topdown)
   in the browser, no Python needed (the free app may take about 30 seconds to wake up).
+- The [Measurement Uncertainty Handbook](https://mantas123456.github.io/measurement-uncertainty-handbook/) goes deeper: its
+  [uncertainty chapter](https://mantas123456.github.io/measurement-uncertainty-handbook/03-uncertainty/) will compare GUM, Nordtest top-down,
+  Monte Carlo and bootstrap on the same data in runnable Python notebooks (in preparation).
 
 ## Related clauses
 
